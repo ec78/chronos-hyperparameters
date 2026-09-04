@@ -1,0 +1,13 @@
+# Python virtual environment (reproducible from requirements.txt)
+.venv/
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Local secrets, if any ever show up
+.env

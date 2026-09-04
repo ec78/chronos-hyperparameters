@@ -1,0 +1,2 @@
+dataset,model,horizon,n_forecasts,rmse,mae,mase,directional_accuracy,mean_inference_time,mean_elapsed_seconds,search_trial_number,search_tuning_slice_mase,frozen_context_length,frozen_point_forecast_method,frozen_max_output_patches
+Electricity-CISO,Chronos-2-Tuned,168,84,2522.8598341785605,1914.7435825892858,1.0911824911605712,0.6309523809523809,12.246480467856859,12.246480467856859,10,1.7633511395912174,8192,median,4
